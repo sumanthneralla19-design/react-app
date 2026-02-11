@@ -1,0 +1,45 @@
+ /* src/index.css */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 500px;
+  margin: 60px auto;
+  background: #020617;
+  padding: 24px;
+  border-radius: 12px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin: 16px 0;
+}
+
+.progress {
+  background: #1e293b;
+  height: 12px;
+  border-radius: 6px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.bar {
+  height: 100%;
+  background: #22c55e;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #3b82f6;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
